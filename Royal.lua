@@ -1,0 +1,1 @@
+--[[ v1.0.0 https://wearedevs.net/obfuscator ]] return(function(...)local O={"\081\051\086\073\089\113\068\070";"\080\066\050\097\049\111\077\056\055\076\101\107\107\106\074\085\043\103\051\047\121\056\061\061", … }end)(getfenv and getfenv()or _ENV,unpack or table[Z(992899-978424)],newproxy,setmetatable,getmetatable,select,{...})end)(...)~~
